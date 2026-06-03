@@ -15,7 +15,12 @@ export const metadata: Metadata = {
   title: "Caris Medical Lab | Accurate Diagnostics. Trusted Care.",
   description:
     "Professional medical laboratory in Lagos, Nigeria. Fast, reliable diagnostic testing including blood tests, infection screening, hormonal tests, fertility tests, and corporate screening.",
-  keywords: "medical lab Lagos, blood test, infection screening, hormonal test, fertility test, diagnostic lab Nigeria",
+  keywords:
+    "medical lab Lagos, blood test, infection screening, hormonal test, fertility test, diagnostic lab Nigeria",
+  icons: {
+    icon: "/caris-logo-real.png",
+    apple: "/caris-logo-real.png",
+  },
 };
 
 export default function RootLayout({
